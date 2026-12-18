@@ -1,0 +1,14 @@
+{
+    "name": "playwright-saucedemo-automation",
+    "version": "1.0.0",
+    "description": "Playwright test automation for the SauceDemo e-commerce site",
+    "scripts": {
+      "test": "playwright test",
+      "report": "playwright show-report"
+    },
+    "author": "Pinninti Mahidar Reddy",
+    "license": "ISC",
+    "devDependencies": {
+      "@playwright/test": "^1.40.0"
+    }
+}
